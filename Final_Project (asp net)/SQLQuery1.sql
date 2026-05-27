@@ -1,0 +1,1 @@
+﻿UPDATE Users SET TotalSent = 0 WHERE TotalSent IS NULL;
